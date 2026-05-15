@@ -1,0 +1,5 @@
+python-telegram-bot[webhooks]==22.1
+groq==0.24.0
+google-auth==2.40.1
+google-api-python-client==2.169.0
+pytz==2024.1
